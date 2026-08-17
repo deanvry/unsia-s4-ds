@@ -1,0 +1,24 @@
+# requirements dari pertemuan 1-13 data science
+
+imbalanced-learn
+ipykernel
+jupyter
+jupyter
+matplotlib
+matplotlib
+missingno
+mlxtend
+nltk
+numpy
+numpy
+pandas
+pandas
+requests
+scikit-learn
+scikit-learn
+scipy
+scipy
+seaborn
+seaborn
+tensorflow
+wordcloud
