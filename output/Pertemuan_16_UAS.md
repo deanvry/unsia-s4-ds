@@ -79,7 +79,7 @@ plt.show()
 
 
     
-![png](Pertemuan_16_UAS_Regresi_Linear_files/Pertemuan_16_UAS_Regresi_Linear_7_0.png)
+![png](Pertemuan_16_UAS_files/Pertemuan_16_UAS_7_0.png)
     
 
 
@@ -216,7 +216,7 @@ plt.show()
 
 
     
-![png](Pertemuan_16_UAS_Regresi_Linear_files/Pertemuan_16_UAS_Regresi_Linear_19_0.png)
+![png](Pertemuan_16_UAS_files/Pertemuan_16_UAS_19_0.png)
     
 
 

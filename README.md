@@ -15,19 +15,19 @@ Notebook disusun secara bertahap mengikuti materi perkuliahan, mulai dari pengen
 
 | Pertemuan | Topik | Notebook | Output Markdown |
 |---|---|---|---|
-| 01 | Pengenalan Data Science: definisi, tiga pilar, peran, CRISP-DM, dan tools Data Science | [Pertemuan 01](Pertemuan_01.ipynb) | [Output Pertemuan 01](output/Pertemuan_01.md) |
-| 02 | Struktur Data Python, NumPy & Pandas: list, tuple, dictionary, set, ndarray, DataFrame, filtering, dan groupby | [Pertemuan 02](Pertemuan_02.ipynb) | [Output Pertemuan 02](output/Pertemuan_02.md) |
-| 03 | Data Cleaning: missing values, duplikat, normalisasi string, outlier IQR, imputasi, JSON, dan validasi data | [Pertemuan 03](Pertemuan_03.ipynb) | [Output Pertemuan 03](output/Pertemuan_03.md) |
-| 04 | Statistika Dasar & Analisis Data: statistik deskriptif, distribusi, histogram, boxplot, violin plot, korelasi, scatter plot, dan heatmap | [Pertemuan 04](Pertemuan_04.ipynb) | [Output Pertemuan 04](output/Pertemuan_04.md) |
-| 05 | Visualisasi Data: prinsip visualisasi, Matplotlib, Seaborn, dashboard statis, dan What? So what? Now what? | [Pertemuan 05](Pertemuan_05.ipynb) | [Output Pertemuan 05](output/Pertemuan_05.md) |
-| 06 | Persiapan Data: missing values, encoding, train-test split, scaling, dan pencegahan data leakage | [Pertemuan 06](Pertemuan_06.ipynb) | [Output Pertemuan 06](output/Pertemuan_06.md) |
-| 07 | Pengantar ML: Regresi Linier: preprocessing, train-test split, StandardScaler, Linear Regression, MAE, RMSE, R², dan residual plot | [Pertemuan 07](Pertemuan_07.ipynb) | [Output Pertemuan 07](output/Pertemuan_07.md) |
-| 09 | Algoritma Klasifikasi (Bagian 1): Logistic Regression, Decision Tree, Confusion Matrix, Accuracy, Precision, Recall, dan F1-Score | [Pertemuan 09](Pertemuan_09.ipynb) | [Output Pertemuan 09](output/Pertemuan_09.md) |
-| 10 | Algoritma Klasifikasi (Bagian 2): Random Forest, Imbalanced Dataset, dan Customer Churn Prediction | [Pertemuan 10](Pertemuan_10.ipynb) | [Output Pertemuan 10](output/Pertemuan_10.md) |
-| 11 | Unsupervised Learning (Clustering): K-Means, Hierarchical Clustering, dan Elbow Method | [Pertemuan 11](Pertemuan_11.ipynb) | [Output Pertemuan 11](output/Pertemuan_11.md) |
-| 12 | Asosiasi Data & Sistem Rekomendasi Dasar: Apriori, Market Basket Analysis, Collaborative Filtering, dan Content-Based Filtering | [Pertemuan 12](Pertemuan_12.ipynb) | [Output Pertemuan 12](output/Pertemuan_12.md) |
-| 13 | Pengantar Deep Learning & NLP Dasar: Artificial Neural Network (ANN), TF-IDF, dan Analisis Sentimen | [Pertemuan 13](Pertemuan_13.ipynb) | [Output Pertemuan 13](output/Pertemuan_13.md) |
-| 16 | Ujian Akhir Semester. Pengantar Machine Learning: Regresi Linear | [Pertemuan 16](Pertemuan_16_UAS.ipynb) | [Output Pertemuan 16](output/Pertemuan_16_UAS.md) |
+| 01 | Pengenalan Data Science: definisi, tiga pilar, peran, CRISP-DM, dan tools Data Science | [Notebook Pertemuan 01](Pertemuan_01.ipynb) | [Output Pertemuan 01](output/Pertemuan_01.md) |
+| 02 | Struktur Data Python, NumPy & Pandas: list, tuple, dictionary, set, ndarray, DataFrame, filtering, dan groupby | [Notebook Pertemuan 02](Pertemuan_02.ipynb) | [Output Pertemuan 02](output/Pertemuan_02.md) |
+| 03 | Data Cleaning: missing values, duplikat, normalisasi string, outlier IQR, imputasi, JSON, dan validasi data | [Notebook Pertemuan 03](Pertemuan_03.ipynb) | [Output Pertemuan 03](output/Pertemuan_03.md) |
+| 04 | Statistika Dasar & Analisis Data: statistik deskriptif, distribusi, histogram, boxplot, violin plot, korelasi, scatter plot, dan heatmap | [Notebook Pertemuan 04](Pertemuan_04.ipynb) | [Output Pertemuan 04](output/Pertemuan_04.md) |
+| 05 | Visualisasi Data: prinsip visualisasi, Matplotlib, Seaborn, dashboard statis, dan What? So what? Now what? | [Notebook Pertemuan 05](Pertemuan_05.ipynb) | [Output Pertemuan 05](output/Pertemuan_05.md) |
+| 06 | Persiapan Data: missing values, encoding, train-test split, scaling, dan pencegahan data leakage | [Notebook Pertemuan 06](Pertemuan_06.ipynb) | [Output Pertemuan 06](output/Pertemuan_06.md) |
+| 07 | Pengantar ML: Regresi Linier: preprocessing, train-test split, StandardScaler, Linear Regression, MAE, RMSE, R², dan residual plot | [Notebook Pertemuan 07](Pertemuan_07.ipynb) | [Output Pertemuan 07](output/Pertemuan_07.md) |
+| 09 | Algoritma Klasifikasi (Bagian 1): Logistic Regression, Decision Tree, Confusion Matrix, Accuracy, Precision, Recall, dan F1-Score | [Notebook Pertemuan 09](Pertemuan_09.ipynb) | [Output Pertemuan 09](output/Pertemuan_09.md) |
+| 10 | Algoritma Klasifikasi (Bagian 2): Random Forest, Imbalanced Dataset, dan Customer Churn Prediction | [Notebook Pertemuan 10](Pertemuan_10.ipynb) | [Output Pertemuan 10](output/Pertemuan_10.md) |
+| 11 | Unsupervised Learning (Clustering): K-Means, Hierarchical Clustering, dan Elbow Method | [Notebook Pertemuan 11](Pertemuan_11.ipynb) | [Output Pertemuan 11](output/Pertemuan_11.md) |
+| 12 | Asosiasi Data & Sistem Rekomendasi Dasar: Apriori, Market Basket Analysis, Collaborative Filtering, dan Content-Based Filtering | [Notebook Pertemuan 12](Pertemuan_12.ipynb) | [Output Pertemuan 12](output/Pertemuan_12.md) |
+| 13 | Pengantar Deep Learning & NLP Dasar: Artificial Neural Network (ANN), TF-IDF, dan Analisis Sentimen | [Notebook Pertemuan 13](Pertemuan_13.ipynb) | [Output Pertemuan 13](output/Pertemuan_13.md) |
+| 16 | Ujian Akhir Semester. Pengantar Machine Learning: Regresi Linear | [Notebook Pertemuan 16](Pertemuan_16_UAS.ipynb) | [Output Pertemuan 16](output/Pertemuan_16_UAS.md) |
 
 ## Struktur Repository
 
